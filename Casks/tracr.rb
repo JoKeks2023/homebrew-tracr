@@ -1,6 +1,6 @@
 cask "tracr" do
-  version "0.12.0"
-  sha256 "d835ef35081aee9d4428d959500b1a1a877caa9bd6bd2902c2a665863da1617a"
+  version "0.13.0"
+  sha256 "48470bef2487cd108e896c654218695f3970ffe7d7b706a0514627d1736b4f97"
 
   url "https://github.com/JoKeks2023/tracr/releases/download/v#{version}/tracr-#{version}-universal.dmg"
   name "tracr"
